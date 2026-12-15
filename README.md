@@ -1,11 +1,14 @@
 # Oro praktika
 
-Skriptas failai/oras.sh pagal temperatūrą (sveikasis skaičius, °C) išveda, koks oras.
+Skriptas oras.sh aplanke failai pagal temperatūrą (sveikasis skaičius, °C) išveda, koks oras.
 
 ## Paleidimas
 
-./failai/oras.sh 10
-./failai/oras-testas.sh
+```bash
+cd failai
+./oras.sh 10
+./oras-testas.sh
+```
 
 ## Reikalavimai
 
