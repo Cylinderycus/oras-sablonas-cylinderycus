@@ -18,10 +18,10 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Paleisti ribu testą
-      -  run: ./ribu-testas.sh
-         working-directory: failai
+      - run: ./ribu-testas.sh
+        working-directory: failai
   diegimas:
     needs: [testai, ribu-testai]
     runs-on: ubuntu-latest
     steps:
-      -run 
+      - run: echo "diegimas"
