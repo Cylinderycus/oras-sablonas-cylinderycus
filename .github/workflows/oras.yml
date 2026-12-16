@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v6
       - name: Paleisti ribu testą
       -  run: ./ribu-testas.sh
-        working-directory: failai
+         working-directory: failai
   diegimas:
     needs: [testai, ribu-testai]
     runs-on: ubuntu-latest
