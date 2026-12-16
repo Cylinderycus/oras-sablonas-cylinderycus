@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Paleisti testą
-        run: ./oras-testas.sh
+      - run: ./oras-testas.sh
         working-directory: failai
 
   ribu-testai:
@@ -18,5 +18,10 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Paleisti ribu testą
-        run: ./ribu-testas.sh
-        working-directory: failai   
+      -  run: ./ribu-testas.sh
+        working-directory: failai
+  diegimas:
+    needs: [testai, ribu-testai]
+    runs-on: ubuntu-latest
+    steps:
+      -run 
