@@ -9,7 +9,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - name: Paleisti testą
       - run: ./oras-testas.sh
         working-directory: failai
 
@@ -17,7 +16,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - name: Paleisti ribu testą
       - run: ./ribu-testas.sh
         working-directory: failai
   diegimas:
