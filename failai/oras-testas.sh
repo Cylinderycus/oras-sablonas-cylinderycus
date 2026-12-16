@@ -36,7 +36,7 @@ fi
 echo "Pavyko: $PAVYKO iš $((PAVYKO + KLAIDA))"
 [[ $KLAIDA -eq 0 ]]
 
-if [[ $? -ne 0 ]]; then
+if [[ $KLAIDA -ne 0 ]]; then
   exit 1
 else
   exit 0

@@ -16,10 +16,9 @@ else
   echo "❌ 16: laukta Šilta, gauta $GAUTA"
   KLAIDA=$((KLAIDA + 1))
 fi
-echo "Ribų patikros pavyko"
-
 if [[ $KLAIDA -ne 0 ]]; then
   exit 1
 else
+  echo "Ribų patikros pavyko"
   exit 0
 fi
