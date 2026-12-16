@@ -18,3 +18,5 @@ cd failai
 - be argumento – instrukcija į stderr ir kodas 2.
 
 asd
+
+asd
